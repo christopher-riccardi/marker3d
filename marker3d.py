@@ -13,13 +13,12 @@ import plotly.graph_objects as go
 import scipy.sparse as sp
 from scipy.ndimage import binary_closing, gaussian_filter
 
-
 pn.extension("plotly", sizing_mode="stretch_width")
 pn.config.raw_css.append(
     "body, .bk, .bk-root { font-family: Arial, sans-serif !important; }"
 )
 
-APP_TITLE = "Marker3D — AnnData explorer"
+APP_TITLE = "Marker3D - AnnData explorer"
 DEFAULT_CAMERA = dict(eye=dict(x=1.5, y=-1.5, z=0.9))
 COLOR_SCALES = ["Viridis", "Magma", "Inferno", "Plasma", "Cividis", "Turbo"]
 THEMES = {
