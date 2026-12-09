@@ -946,7 +946,7 @@ advanced_controls = pn.Card(
 
 controls = pn.Column(main_controls, advanced_controls, plot_status, width=340)
 
-
+#
 pn.template.FastListTemplate(
     title=APP_TITLE,
     sidebar=[controls],
