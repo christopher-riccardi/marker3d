@@ -1,3 +1,21 @@
+"""3D explorer for spatial feature counts in one AnnData file.
+
+Run with::
+
+    panel serve --show marker3d.py
+
+Enter the path to an H5AD file in the app and click ``Load H5AD``. The matrix
+is expected to contain observations in rows and features in columns.
+Coordinates are read from a recognized pair of ``adata.obs`` columns or a
+spatial ``adata.obsm`` array. Values can represent one matrix feature, one
+numeric ``adata.obs`` field, or an aggregation over features sharing a
+categorical ``adata.var`` value.
+
+The app has no project metadata dependency and never edits the input H5AD or
+any sidecar file.
+
+Christopher Riccardi, Postdoc at CHLA, 2026
+"""
 from __future__ import annotations
 
 import html
