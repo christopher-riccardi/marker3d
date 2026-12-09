@@ -337,6 +337,7 @@ def plane_trace(affine, level: float, color: str = "#39d3ff"):
     )
 
 
+
 STORE: AnnDataStore | None = None
 SUSPEND = False
 VIEWPORT: dict[str, float] = {}
