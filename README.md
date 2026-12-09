@@ -47,4 +47,4 @@ You could install the Python packages with:
 pip install anndata==0.11.4 numpy==2.0.1 pandas==2.3.0 panel==1.8.2 plotly==7.0.0 scipy==1.15.2
 ```
 
-Or ask you favorite agent to solve this for you. Have fun  
+Or ask your favorite agent to solve this for you. Have fun  
